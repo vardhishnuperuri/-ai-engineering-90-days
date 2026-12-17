@@ -3,3 +3,4 @@
 __pycache__/
 .pytest_cache/
 *.pyc
+/day-02-agent-memory/*.json
