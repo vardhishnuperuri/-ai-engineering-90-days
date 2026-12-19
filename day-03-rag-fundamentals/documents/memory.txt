@@ -1,0 +1,1 @@
+Conversation memory tracks earlier turns so an assistant can interpret follow-up questions. A sliding window keeps only the most recent messages to bound prompt length. Older details may be lost. Document retrieval searches a separate knowledge collection and can work without storing any chat history.

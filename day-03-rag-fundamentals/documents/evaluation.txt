@@ -1,0 +1,1 @@
+Evaluate a RAG system with questions paired with known supporting passages. Recall at k measures the fraction of relevant passages found among the first k results. Inspect retrieval separately from generation. When retrieval succeeds but the answer is wrong, compare each claim to the evidence. Include unanswerable questions to check whether the agent admits missing information.

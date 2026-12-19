@@ -1,0 +1,3 @@
+Retrieval-augmented generation (RAG) looks up relevant passages before asking a language model to answer. A chunk is a short passage from a larger document. Overlapping chunks repeat some words so that a fact crossing a boundary can still be read together. Too much overlap wastes embedding requests and can fill the prompt with repeated evidence.
+
+An embedding represents meaning as a vector of numbers. Cosine similarity compares the directions of two vectors. A retriever ranks chunks by similarity to the question and selects up to k matches. A high similarity score indicates related content but does not establish factual support. Check the cited passage before relying on an answer.
