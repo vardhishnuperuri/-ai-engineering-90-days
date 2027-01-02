@@ -1,0 +1,4 @@
+The fictional Northstar Workshop keeps its project notes in plain text files.
+The workshop uses copper tokens to track completed garden design activities.
+Its next community event is the Lantern Planning Day in the town of Cedar Bay.
+Volunteers should bring a notebook and meet at the workshop at 10 AM.
