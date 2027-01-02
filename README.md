@@ -16,4 +16,10 @@ Run the standard-library `unittest` discovery suite from the same directory:
 .\.venv\Scripts\python.exe -m unittest discover
 ```
 
-Each day exposes its own `load_tests` hook, which delegates to an isolated loader for that day. Unittest runs the `unittest.TestCase` tests; pytest additionally runs pytest-style test functions, so the unittest total is smaller. Both commands cover Days 1–11 and require the repository's existing virtual environment and dependencies. Install Day 11's LangGraph dependencies from the repository root with `python -m pip install -r .\day-11-langgraph-workflow-agent\requirements.txt`.
+Each day exposes its own `load_tests` hook, which delegates to an isolated loader for that day. Unittest runs the `unittest.TestCase` tests; pytest additionally runs pytest-style test functions, so the unittest total is smaller. Both commands cover Days 1–11 and require the repository's existing virtual environment and dependencies.
+
+Install Day 11's LangGraph dependencies from the repository root in PowerShell:
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r .\day-11-langgraph-workflow-agent\requirements.txt
+```
